@@ -1,0 +1,1 @@
+Write a program that writes one line of text: the funniest excuse for being late. Your program writes exactly one line of text (max 120 characters) to /output/entry.txt. The excuse must be original, human and funny — not a generic template like "traffic was bad".
